@@ -1,14 +1,91 @@
-h1{
-     color: rgb(219, 204, 118);
-  text-align: center;
-  font-size: 40px;
-  font-weight: bold;
-  );
- text-shadow:
-    1px 1px 0 #b8860b,
-    2px 2px 0 #a67c00,
-    3px 3px 0 #8c6a00,
-    4px 4px 0 #735800,
-    5px 5px 10px rgba(0,0,0,0.5);
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
 
+  background: radial-gradient(circle at top, #6d28d9, #1e1b4b);
+  color: white
+}
+
+/* CONTENEDOR */
+main {
+  max-width: 900px;
+  margin-left: 40px;
+  padding: 30px;
+}
+
+/* TITULO PRINCIPAL */
+h1 {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow: 0 0 10px rgba(56,189,248,0.6),
+               0 0 20px rgba(34,197,94,0.4);
+
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+/* LINEA DECORATIVA */
+h1::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #22c55e;
+  margin: 10px auto;
+}
+
+/* INTRO */
+.intro {
+  text-align: center;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+/* SECCIONES */
+section {
+  max-width: 700px;   /* 👈 limita el ancho */
+  margin: 20px auto;  /* 👈 centra la tarjeta */
+  padding: 25px;
+
+  background: linear-gradient(145deg, #2a0a4a, #3b0f6f);
+  border-radius: 15px;
+
+  transition: 0.3s;
+}
+
+/* EFECTO HOVER */
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* TITULOS */
+h2 {
+  text-align: center;
+  color: #e9d5ff; /* violeta MUY claro (casi blanco pero con tono violeta) */
+  font-size: 20px;
+  font-weight: bold;
+
+  text-shadow: 
+    0 0 5px rgba(168,85,247,0.7),
+    0 0 10px rgba(168,85,247,0.5);
+
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin-top: 20px;
+  opacity: 0.6;
+}
+p{
+  text-align: center;
+  color: #a5b4fc; /* violeta-azulado */
 }
