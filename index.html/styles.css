@@ -1,0 +1,14 @@
+h1{
+     color: rgb(219, 204, 118);
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  );
+ text-shadow:
+    1px 1px 0 #b8860b,
+    2px 2px 0 #a67c00,
+    3px 3px 0 #8c6a00,
+    4px 4px 0 #735800,
+    5px 5px 10px rgba(0,0,0,0.5);
+
+}
